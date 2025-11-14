@@ -1,0 +1,12 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.21.0
+motor>=3.1.1
+python-jose>=3.3.0
+passlib[bcrypt]>=1.7.4
+pydantic>=1.10.0
+pymongo>=4.6.0
+b2sdk>=1.24.0
+python-multipart>=0.0.6
+
+# Optional for development
+python-dotenv>=1.0.0
